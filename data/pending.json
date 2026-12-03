@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 715931,
-    "title": "Emancipation",
-    "release_date": "2022-12-02",
-    "vote_average": 7.741,
-    "vote_count": 1327,
-    "overview": "Inspired by the gripping true story of a man who would do anything for his family—and for freedom. When Peter, an enslaved man, risks his life to escape and return to his family, he embarks on a perilous journey of love and endurance.",
-    "score": 83.65574184572887
+    "id": 1366,
+    "title": "Rocky",
+    "release_date": "1976-12-03",
+    "vote_average": 7.806,
+    "vote_count": 9173,
+    "overview": "Rocky Balboa is a Philadelphia club fighter who seems to be going nowhere. But when a stroke of fate puts him in the ring with a world heavyweight champion, Rocky knows that it's his one shot at the big time — a once-in-a-lifetime opportunity to go the distance and come out a winner!",
+    "score": 100.9850227870152
   },
   "facts": [
-    "Did you know the movie is inspired by the gripping true story of an enslaved man named Peter who risks his life to escape and get back to his family?",
-    "Peter's incredible journey is described as a perilous one filled with love and endurance as he fights for his freedom.",
-    "The film follows a man who would truly do anything both for his family and for freedom itself!"
+    "Did you know that Sylvester Stallone didn't just star in *Rocky* (1976), but he also wrote the whole thing himself?",
+    "Before getting his shot at glory, the movie's main character Rocky Balboa actually made ends meet as a loanshark debt collector in Philadelphia.",
+    "Instead of being a top-tier athlete from the start, Rocky actually began his career as a poor, small-time club fighter going nowhere."
   ],
-  "preparedAt": "2026-12-02T11:09:36.738Z"
+  "preparedAt": "2026-12-03T15:15:42.357Z"
 }
