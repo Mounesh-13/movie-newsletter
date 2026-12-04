@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 1366,
-    "title": "Rocky",
-    "release_date": "1976-12-03",
-    "vote_average": 7.806,
-    "vote_count": 9173,
-    "overview": "Rocky Balboa is a Philadelphia club fighter who seems to be going nowhere. But when a stroke of fate puts him in the ring with a world heavyweight champion, Rocky knows that it's his one shot at the big time — a once-in-a-lifetime opportunity to go the distance and come out a winner!",
-    "score": 100.9850227870152
+    "id": 11005,
+    "title": "Awakenings",
+    "release_date": "1990-12-04",
+    "vote_average": 7.785,
+    "vote_count": 3041,
+    "overview": "Dr. Malcolm Sayer, a shy research physician, uses an experimental drug to \"awaken\" the catatonic victims of a rare disease. Leonard is the first patient to receive the controversial treatment. His awakening, filled with awe and enthusiasm, proves a rebirth for Sayer too, as the exuberant patient reveals life's simple but unutterably sweet pleasures to the introverted doctor.",
+    "score": 84.81603284028826
   },
   "facts": [
-    "Did you know that Sylvester Stallone didn't just star in *Rocky* (1976), but he also wrote the whole thing himself?",
-    "Before getting his shot at glory, the movie's main character Rocky Balboa actually made ends meet as a loanshark debt collector in Philadelphia.",
-    "Instead of being a top-tier athlete from the start, Rocky actually began his career as a poor, small-time club fighter going nowhere."
+    "Robin Williams's character, Dr. Malcolm Sayer, was actually based on Oliver Sacks, who wrote the 1973 nonfiction memoir the movie is based on.",
+    "The film centers on a shy research physician who uses an experimental drug to wake up catatonic victims of a rare disease.",
+    "Leonard is the very first patient to get this controversial treatment, and his enthusiastic awakening ends up being a total rebirth for the doctor himself!"
   ],
-  "preparedAt": "2026-12-03T15:15:42.357Z"
+  "preparedAt": "2026-12-04T21:07:06.218Z"
 }
