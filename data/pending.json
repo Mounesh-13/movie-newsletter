@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 11005,
-    "title": "Awakenings",
-    "release_date": "1990-12-04",
-    "vote_average": 7.785,
-    "vote_count": 3041,
-    "overview": "Dr. Malcolm Sayer, a shy research physician, uses an experimental drug to \"awaken\" the catatonic victims of a rare disease. Leonard is the first patient to receive the controversial treatment. His awakening, filled with awe and enthusiasm, proves a rebirth for Sayer too, as the exuberant patient reveals life's simple but unutterably sweet pleasures to the introverted doctor.",
-    "score": 84.81603284028826
+    "id": 489,
+    "title": "Good Will Hunting",
+    "release_date": "1997-12-05",
+    "vote_average": 8.169,
+    "vote_count": 14698,
+    "overview": "Will Hunting is a headstrong, working-class genius who is failing the lessons of life. After one too many run-ins with the law, Will's last chance is a psychology professor, who might be the only man who can reach him.",
+    "score": 90.02451648608725
   },
   "facts": [
-    "Robin Williams's character, Dr. Malcolm Sayer, was actually based on Oliver Sacks, who wrote the 1973 nonfiction memoir the movie is based on.",
-    "The film centers on a shy research physician who uses an experimental drug to wake up catatonic victims of a rare disease.",
-    "Leonard is the very first patient to get this controversial treatment, and his enthusiastic awakening ends up being a total rebirth for the doctor himself!"
+    "Before he was hanging out with a psychology professor on screen, Matt Damon actually co-wrote the entire film alongside his co-star Ben Affleck!",
+    "Will Hunting isn't just any ordinary genius—he's a self-taught whiz working as a janitor right at MIT before his unbelievable talent gets noticed.",
+    "To keep himself out of jail, Will has to strike a deal that involves studying under a professor and going to therapy with a psychologist named Sean Maguire."
   ],
-  "preparedAt": "2026-12-04T21:07:06.218Z"
+  "preparedAt": "2026-12-05T20:48:44.603Z"
 }
