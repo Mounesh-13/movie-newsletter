@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 489,
-    "title": "Good Will Hunting",
-    "release_date": "1997-12-05",
-    "vote_average": 8.169,
-    "vote_count": 14698,
-    "overview": "Will Hunting is a headstrong, working-class genius who is failing the lessons of life. After one too many run-ins with the law, Will's last chance is a psychology professor, who might be the only man who can reach him.",
-    "score": 90.02451648608725
+    "id": 324857,
+    "title": "Spider-Man: Into the Spider-Verse",
+    "release_date": "2018-12-06",
+    "vote_average": 8.404,
+    "vote_count": 18388,
+    "overview": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension.",
+    "score": 92.56906899015654
   },
   "facts": [
-    "Before he was hanging out with a psychology professor on screen, Matt Damon actually co-wrote the entire film alongside his co-star Ben Affleck!",
-    "Will Hunting isn't just any ordinary genius—he's a self-taught whiz working as a janitor right at MIT before his unbelievable talent gets noticed.",
-    "To keep himself out of jail, Will has to strike a deal that involves studying under a professor and going to therapy with a psychologist named Sean Maguire."
+    "Did you know Phil Lord actually co-wrote the screenplay for the movie alongside Rodney Rothman?",
+    "Wilson 'Kingpin' Fisk built a super collider that accidentally pulled heroes from across the Spider-Verse straight into Miles's dimension!",
+    "Before taking on the mantle, Brooklyn teen Miles Morales was just struggling to juggle school, family, and finding his place in the world."
   ],
-  "preparedAt": "2026-12-05T20:48:44.603Z"
+  "preparedAt": "2026-12-06T20:50:41.226Z"
 }
