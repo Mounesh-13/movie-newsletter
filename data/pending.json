@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 324857,
-    "title": "Spider-Man: Into the Spider-Verse",
-    "release_date": "2018-12-06",
-    "vote_average": 8.404,
-    "vote_count": 18388,
-    "overview": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension.",
-    "score": 92.56906899015654
+    "id": 1372,
+    "title": "Blood Diamond",
+    "release_date": "2006-12-08",
+    "vote_average": 7.564,
+    "vote_count": 8739,
+    "overview": "An ex-mercenary turned smuggler. A Mende fisherman. Amid the explosive civil war overtaking 1999 Sierra Leone, these men join for two desperate missions: recovering a rare pink diamond of immense value and rescuing the fisherman's son, conscripted as a child soldier into the brutal rebel forces ripping a swath of torture and bloodshed countrywide.",
+    "score": 88.52292347869466
   },
   "facts": [
-    "Did you know Phil Lord actually co-wrote the screenplay for the movie alongside Rodney Rothman?",
-    "Wilson 'Kingpin' Fisk built a super collider that accidentally pulled heroes from across the Spider-Verse straight into Miles's dimension!",
-    "Before taking on the mantle, Brooklyn teen Miles Morales was just struggling to juggle school, family, and finding his place in the world."
+    "Set against the chaos of 1999 Sierra Leone, the story follows an unlikely duo consisting of an ex-mercenary turned smuggler and a Mende fisherman.",
+    "The men team up for two desperate missions, one of which is to recover a rare pink diamond of immense value.",
+    "Their other dangerous mission is to rescue the fisherman's son, who was tragically conscripted as a child soldier by brutal rebel forces."
   ],
-  "preparedAt": "2026-12-06T20:50:41.226Z"
+  "preparedAt": "2026-12-08T02:28:53.141Z"
 }
