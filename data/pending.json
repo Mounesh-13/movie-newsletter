@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 497,
-    "title": "The Green Mile",
-    "release_date": "1999-12-10",
-    "vote_average": 8.504,
-    "vote_count": 20274,
-    "overview": "A supernatural tale set on death row in a Southern prison, where gentle giant John Coffey possesses the mysterious power to heal people's ailments. When the cell block's head guard, Paul Edgecomb, recognizes Coffey's miraculous gift, he tries desperately to help stave off the condemned man's execution.",
-    "score": 93.65387888431707
+    "id": 947,
+    "title": "Lawrence of Arabia",
+    "release_date": "1962-12-11",
+    "vote_average": 8.004,
+    "vote_count": 3716,
+    "overview": "During World War I, English officer Thomas Edward 'T.E.' Lawrence sets out to unite and lead the diverse, often warring, Arab tribes to fight the Turks.",
+    "score": 87.1801514106432
   },
   "facts": [
-    "Set in a Southern prison death row, this 1999 supernatural tale follows a gentle giant named John Coffey who has the mysterious power to heal people's ailments.",
-    "Paul Edgecomb, the head guard of the cell block, recognizes Coffey's miraculous gift and tries desperately to help stave off the condemned man's execution.",
-    "The film is based on Stephen King's 1996 serial novel of the same name and stars Tom Hanks alongside Michael Clarke Duncan."
+    "Before becoming internationally famous, the real-life Thomas Edward Lawrence was actually a British Army officer, archaeologist, diplomat, and writer.",
+    "His worldwide fame came from both his diverse wartime activities and his ability to describe them vividly in his own writing.",
+    "The famous 1962 film is specifically based on his wartime efforts to unite and lead diverse, often warring, Arab tribes against the Turks during World War I."
   ],
-  "preparedAt": "2026-12-10T03:29:56.793Z"
+  "preparedAt": "2026-12-11T06:04:41.937Z"
 }
