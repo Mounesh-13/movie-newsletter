@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 13223,
-    "title": "Gran Torino",
-    "release_date": "2008-12-12",
-    "vote_average": 7.986,
-    "vote_count": 12072,
-    "overview": "Disgruntled Korean War veteran Walt Kowalski sets out to reform his neighbor, Thao Lor, a Hmong teenager who tried to steal Kowalski's prized possession: a 1972 Gran Torino.",
-    "score": 88.02355845353506
+    "id": 9390,
+    "title": "Jerry Maguire",
+    "release_date": "1996-12-13",
+    "vote_average": 7.01,
+    "vote_count": 4025,
+    "overview": "Jerry Maguire used to be a typical sports agent: willing to do just about anything he could to get the biggest possible contracts for his clients, plus a nice commission for himself. Then, one day, he suddenly has second thoughts about what he's really doing. When he voices these doubts, he ends up losing his job and all of his clients, save Rod Tidwell, an egomaniacal football player.",
+    "score": 87.30953176940777
   },
   "facts": [
-    "Did you know *Gran Torino* made history by featuring a significant Hmong American cast, marking a total first for mainstream American films?",
-    "The film's catchy lead track was a collaborative effort provided by Jamie Cullum and director-star Clint Eastwood himself.",
-    "Behind the movie's soundtrack were composers Kyle Eastwood and Michael Stevens, who teamed up to create the score."
+    "Before his life gets upended, Jerry Maguire was just a typical sports agent who was willing to do pretty much anything to score the biggest contracts and commissions for himself.",
+    "After voicing his sudden second thoughts about his career, Jerry ends up losing not only his job, but almost every single one of his clients.",
+    "The only client who sticks by Jerry after he gets fired is Rod Tidwell, an egomaniacal football player."
   ],
-  "preparedAt": "2026-12-12T06:02:19.287Z"
+  "preparedAt": "2026-12-13T04:49:20.125Z"
 }
