@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 9390,
-    "title": "Jerry Maguire",
-    "release_date": "1996-12-13",
-    "vote_average": 7.01,
-    "vote_count": 4025,
-    "overview": "Jerry Maguire used to be a typical sports agent: willing to do just about anything he could to get the biggest possible contracts for his clients, plus a nice commission for himself. Then, one day, he suddenly has second thoughts about what he's really doing. When he voices these doubts, he ends up losing his job and all of his clients, save Rod Tidwell, an egomaniacal football player.",
-    "score": 87.30953176940777
+    "id": 453,
+    "title": "A Beautiful Mind",
+    "release_date": "2001-12-14",
+    "vote_average": 7.855,
+    "vote_count": 11688,
+    "overview": "From the heights of notoriety to the depths of depravity, John Forbes Nash Jr. experiences it all. As a brilliant but socially awkward mathematician, he made a groundbreaking discovery early in his career and stands on the brink of international acclaim. But as the handsome and arrogant Nash accepts secret work in cryptography, he becomes entangled in a mysterious conspiracy. His life takes a nightmarish turn and he soon finds himself on a painful and harrowing journey of self-discovery.",
+    "score": 96.68548040585249
   },
   "facts": [
-    "Before his life gets upended, Jerry Maguire was just a typical sports agent who was willing to do pretty much anything to score the biggest contracts and commissions for himself.",
-    "After voicing his sudden second thoughts about his career, Jerry ends up losing not only his job, but almost every single one of his clients.",
-    "The only client who sticks by Jerry after he gets fired is Rod Tidwell, an egomaniacal football player."
+    "The 2001 biographical drama A Beautiful Mind was directed by Ron Howard and featured a screenplay penned by Akiva Goldsman.",
+    "The movie's story was adapted from Sylvia Nasar's 1998 biography about the brilliant mathematician John Nash.",
+    "Alongside lead actor Russell Crowe, the film's supporting cast includes notable names like Ed Harris, Jennifer Connelly, and Christopher Plummer."
   ],
-  "preparedAt": "2026-12-13T04:49:20.125Z"
+  "preparedAt": "2026-12-14T03:56:37.603Z"
 }
