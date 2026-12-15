@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 453,
-    "title": "A Beautiful Mind",
-    "release_date": "2001-12-14",
-    "vote_average": 7.855,
-    "vote_count": 11688,
-    "overview": "From the heights of notoriety to the depths of depravity, John Forbes Nash Jr. experiences it all. As a brilliant but socially awkward mathematician, he made a groundbreaking discovery early in his career and stands on the brink of international acclaim. But as the handsome and arrogant Nash accepts secret work in cryptography, he becomes entangled in a mysterious conspiracy. His life takes a nightmarish turn and he soon finds himself on a painful and harrowing journey of self-discovery.",
-    "score": 96.68548040585249
+    "id": 424,
+    "title": "Schindler's List",
+    "release_date": "1993-12-15",
+    "vote_average": 8.571,
+    "vote_count": 18336,
+    "overview": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
+    "score": 94.23660920057459
   },
   "facts": [
-    "The 2001 biographical drama A Beautiful Mind was directed by Ron Howard and featured a screenplay penned by Akiva Goldsman.",
-    "The movie's story was adapted from Sylvia Nasar's 1998 biography about the brilliant mathematician John Nash.",
-    "Alongside lead actor Russell Crowe, the film's supporting cast includes notable names like Ed Harris, Jennifer Connelly, and Christopher Plummer."
+    "Did you know the movie is actually based on a 1982 historical novel called *Schindler's Ark* by Thomas Keneally?",
+    "Steven Spielberg didn't just direct the film—he also co-produced this powerful 1993 historical drama.",
+    "The film's plot centers on Oskar Schindler employing mostly Polish-Jewish refugees in his factories during World War II to save their lives."
   ],
-  "preparedAt": "2026-12-14T03:56:37.603Z"
+  "preparedAt": "2026-12-15T10:16:16.026Z"
 }
