@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 424,
-    "title": "Schindler's List",
-    "release_date": "1993-12-15",
-    "vote_average": 8.571,
-    "vote_count": 18336,
-    "overview": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
-    "score": 94.23660920057459
+    "id": 10649,
+    "title": "The Enforcer",
+    "release_date": "1976-12-16",
+    "vote_average": 6.73,
+    "vote_count": 1066,
+    "overview": "Dirty Harry Callahan returns again, this time saddled with a rookie female partner. Together, they must stop a terrorist group consisting of angry Vietnam veterans.",
+    "score": 88.35551440938112
   },
   "facts": [
-    "Did you know the movie is actually based on a 1982 historical novel called *Schindler's Ark* by Thomas Keneally?",
-    "Steven Spielberg didn't just direct the film—he also co-produced this powerful 1993 historical drama.",
-    "The film's plot centers on Oskar Schindler employing mostly Polish-Jewish refugees in his factories during World War II to save their lives."
+    "Dirty Harry Callahan is back in action, and this time he's teamed up with a brand new rookie female partner!",
+    "The dynamic duo has to work together to take down a dangerous terrorist group.",
+    "Turns out, the terrorist group is made up entirely of angry Vietnam veterans."
   ],
-  "preparedAt": "2026-12-15T10:16:16.026Z"
+  "preparedAt": "2026-12-16T06:04:45.017Z"
 }
