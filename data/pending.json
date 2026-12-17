@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 10649,
-    "title": "The Enforcer",
-    "release_date": "1976-12-16",
-    "vote_average": 6.73,
-    "vote_count": 1066,
-    "overview": "Dirty Harry Callahan returns again, this time saddled with a rookie female partner. Together, they must stop a terrorist group consisting of angry Vietnam veterans.",
-    "score": 88.35551440938112
+    "id": 122,
+    "title": "The Lord of the Rings: The Return of the King",
+    "release_date": "2003-12-17",
+    "vote_average": 8.51,
+    "vote_count": 28088,
+    "overview": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​",
+    "score": 93.99704163291459
   },
   "facts": [
-    "Dirty Harry Callahan is back in action, and this time he's saddled with a rookie female partner!",
-    "Together, this unlikely duo has to stop a terrorist group made up of angry Vietnam veterans.",
-    "This gripping showdown unfolds in the 1976 movie featured in the text."
+    "Did you know the screenplay for this 2003 epic fantasy was crafted by Peter Jackson alongside Fran Walsh and Philippa Boyens?",
+    "While armies mass for a final world-defining battle, one member of the Fellowship is actually revealed to be the noble heir to the throne of the Kings of Men!",
+    "The film's massive ensemble cast features stars like Elijah Wood, Ian McKellen, Liv Tyler, Viggo Mortensen, and Sean Astin."
   ],
-  "preparedAt": "2026-12-16T21:20:08.131Z"
+  "preparedAt": "2026-12-17T18:00:39.101Z"
 }
