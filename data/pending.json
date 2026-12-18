@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 122,
-    "title": "The Lord of the Rings: The Return of the King",
-    "release_date": "2003-12-17",
-    "vote_average": 8.51,
-    "vote_count": 28088,
-    "overview": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​",
-    "score": 93.99704163291459
+    "id": 120,
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "release_date": "2001-12-18",
+    "vote_average": 8.453,
+    "vote_count": 29148,
+    "overview": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
+    "score": 103.45921752170551
   },
   "facts": [
-    "Did you know the screenplay for this 2003 epic fantasy was crafted by Peter Jackson alongside Fran Walsh and Philippa Boyens?",
-    "While armies mass for a final world-defining battle, one member of the Fellowship is actually revealed to be the noble heir to the throne of the Kings of Men!",
-    "The film's massive ensemble cast features stars like Elijah Wood, Ian McKellen, Liv Tyler, Viggo Mortensen, and Sean Astin."
+    "Did you know this epic fantasy was directed by Peter Jackson, who also co-wrote the screenplay alongside Fran Walsh and Philippa Boyens?",
+    "The star-studded ensemble cast actually features Dominic Monaghan in his very first film debut!",
+    "The story kicks off when a young hobbit named Frodo Baggins inherits a mysterious ring from his uncle Bilbo and has to leave home."
   ],
-  "preparedAt": "2026-12-17T18:00:39.101Z"
+  "preparedAt": "2026-12-18T17:49:59.083Z"
 }
