@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 120,
-    "title": "The Lord of the Rings: The Fellowship of the Ring",
-    "release_date": "2001-12-18",
-    "vote_average": 8.453,
-    "vote_count": 29148,
-    "overview": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
-    "score": 103.45921752170551
+    "id": 792,
+    "title": "Platoon",
+    "release_date": "1986-12-19",
+    "vote_average": 7.743,
+    "vote_count": 5470,
+    "overview": "As a young and naive recruit in Vietnam, Chris Taylor faces a moral crisis when confronted with the horrors of war and the duality of man.",
+    "score": 94.90597465266687
   },
   "facts": [
-    "Did you know this epic fantasy was directed by Peter Jackson, who also co-wrote the screenplay alongside Fran Walsh and Philippa Boyens?",
-    "The star-studded ensemble cast actually features Dominic Monaghan in his very first film debut!",
-    "The story kicks off when a young hobbit named Frodo Baggins inherits a mysterious ring from his uncle Bilbo and has to leave home."
+    "A military platoon usually has between 20 and 50 troops, though some specific ones can range anywhere from 10 to 100 people!",
+    "It is typically the smallest military unit that is led by a commissioned officer, usually a junior officer like a first or second lieutenant.",
+    "In the movie, a young and naive recruit named Chris Taylor heads to Vietnam and faces a moral crisis over the horrors of war and the duality of man."
   ],
-  "preparedAt": "2026-12-18T17:49:59.083Z"
+  "preparedAt": "2026-12-19T17:14:39.530Z"
 }
