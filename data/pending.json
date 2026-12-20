@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 792,
-    "title": "Platoon",
-    "release_date": "1986-12-19",
-    "vote_average": 7.743,
-    "vote_count": 5470,
-    "overview": "As a young and naive recruit in Vietnam, Chris Taylor faces a moral crisis when confronted with the horrors of war and the duality of man.",
-    "score": 94.90597465266687
+    "id": 240,
+    "title": "The Godfather Part II",
+    "release_date": "1974-12-20",
+    "vote_average": 8.575,
+    "vote_count": 14783,
+    "overview": "In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and in 1910s New York. In the 1950s, Michael Corleone attempts to expand the family business into Las Vegas, Hollywood and Cuba.",
+    "score": 94.08952515380582
   },
   "facts": [
-    "A military platoon usually has between 20 and 50 troops, though some specific ones can range anywhere from 10 to 100 people!",
-    "It is typically the smallest military unit that is led by a commissioned officer, usually a junior officer like a first or second lieutenant.",
-    "In the movie, a young and naive recruit named Chris Taylor heads to Vietnam and faces a moral crisis over the horrors of war and the duality of man."
+    "Did you know the movie is actually a two-for-one deal? It acts as both a sequel and a prequel to the 1972 original, telling two parallel stories at the same time!",
+    "The film's plot takes Michael Corleone all over the map in the 1950s as he tries to expand the family business into Las Vegas, Hollywood, and even Cuba.",
+    "Alongside director Francis Ford Coppola, the original novel's author, Mario Puzo, actually co-wrote the screenplay for this epic gangster film."
   ],
-  "preparedAt": "2026-12-19T17:14:39.530Z"
+  "preparedAt": "2026-12-20T17:28:38.323Z"
 }
