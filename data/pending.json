@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 240,
-    "title": "The Godfather Part II",
-    "release_date": "1974-12-20",
-    "vote_average": 8.575,
-    "vote_count": 14783,
-    "overview": "In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and in 1910s New York. In the 1950s, Michael Corleone attempts to expand the family business into Las Vegas, Hollywood and Cuba.",
-    "score": 94.08952515380582
+    "id": 335,
+    "title": "Once Upon a Time in the West",
+    "release_date": "1968-12-21",
+    "vote_average": 8.256,
+    "vote_count": 5199,
+    "overview": "As the railroad builders advance unstoppably through the Arizona desert on their way to the sea, Jill arrives in the small town of Flagstone with the intention of starting a new life.",
+    "score": 89.99183963486716
   },
   "facts": [
-    "Did you know the movie is actually a two-for-one deal? It acts as both a sequel and a prequel to the 1972 original, telling two parallel stories at the same time!",
-    "The film's plot takes Michael Corleone all over the map in the 1950s as he tries to expand the family business into Las Vegas, Hollywood, and even Cuba.",
-    "Alongside director Francis Ford Coppola, the original novel's author, Mario Puzo, actually co-wrote the screenplay for this epic gangster film."
+    "Did you know that the screenplay for this 1968 epic was co-written by director Sergio Leone and Sergio Donati?",
+    "The film's gorgeous widescreen cinematography was handled by the talented Tonino Delli Colli.",
+    "Instead of being added later, the incredible film score was actually composed and conducted by Ennio Morricone."
   ],
-  "preparedAt": "2026-12-20T17:28:38.323Z"
+  "preparedAt": "2026-12-21T21:15:01.717Z"
 }
