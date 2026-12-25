@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 810693,
-    "title": "Jujutsu Kaisen 0",
-    "release_date": "2021-12-24",
-    "vote_average": 8.094,
-    "vote_count": 1931,
-    "overview": "Yuta Okkotsu is a nervous high school student who is suffering from a serious problem—his childhood friend Rika has turned into a curse and won't leave him alone. Since Rika is no ordinary curse, his plight is noticed by Satoru Gojo, a teacher at Jujutsu High, a school where fledgling exorcists learn how to combat curses. Gojo convinces Yuta to enroll, but can he learn enough in time to confront the curse that haunts him?",
-    "score": 87.51156454755879
+    "id": 68718,
+    "title": "Django Unchained",
+    "release_date": "2012-12-25",
+    "vote_average": 8.195,
+    "vote_count": 29242,
+    "overview": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.",
+    "score": 90.88201414554973
   },
   "facts": [
-    "Before it was a hit, this 2021 movie's original manga source material actually went by a completely different name: Tokyo Metropolitan Curse Technical School!",
-    "The story actually started out running in Shueisha's Jump Giga magazine for just a few months, lasting from April to July 2017.",
-    "Even though it kicked off first, it was officially retitled as a prologue and bundled into a single tankōbon volume only after Akutami launched the main Jujutsu Kaisen series in 2018."
+    "Quentin Tarantino both wrote and directed the 2012 revisionist Western film Django Unchained!",
+    "The movie features an all-star main cast including Jamie Foxx, Christoph Waltz, Leonardo DiCaprio, Kerry Washington, and Samuel L. Jackson.",
+    "The plot follows an enslaved man who teams up with a German bounty hunter to rescue his wife from a brutal Mississippi plantation owner."
   ],
-  "preparedAt": "2026-12-24T19:08:45.626Z"
+  "preparedAt": "2026-12-25T18:55:52.616Z"
 }
