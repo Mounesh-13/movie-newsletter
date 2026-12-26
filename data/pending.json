@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 68718,
-    "title": "Django Unchained",
-    "release_date": "2012-12-25",
-    "vote_average": 8.195,
-    "vote_count": 29242,
-    "overview": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.",
-    "score": 90.88201414554973
+    "id": 7345,
+    "title": "There Will Be Blood",
+    "release_date": "2007-12-26",
+    "vote_average": 8.063,
+    "vote_count": 8040,
+    "overview": "Ruthless silver miner, turned oil prospector, Daniel Plainview, moves to oil-rich California. Using his son to project a trustworthy, family-man image, Plainview cons local landowners into selling him their valuable properties for a pittance. However, local preacher Eli Sunday suspects Plainview's motives and intentions, starting a slow-burning feud that threatens both their lives.",
+    "score": 88.4405120974969
   },
   "facts": [
-    "Quentin Tarantino both wrote and directed the 2012 revisionist Western film Django Unchained!",
-    "The movie features an all-star main cast including Jamie Foxx, Christoph Waltz, Leonardo DiCaprio, Kerry Washington, and Samuel L. Jackson.",
-    "The plot follows an enslaved man who teams up with a German bounty hunter to rescue his wife from a brutal Mississippi plantation owner."
+    "The movie is loosely based on a 1927 novel called Oil! written by Upton Sinclair.",
+    "To con local landowners into selling their properties for cheap, Daniel Plainview uses his son to project a trustworthy, family-man image.",
+    "The story kicks off when Plainview moves to oil-rich California after starting out as a silver miner."
   ],
-  "preparedAt": "2026-12-25T18:55:52.616Z"
+  "preparedAt": "2026-12-26T17:48:43.647Z"
 }
