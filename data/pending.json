@@ -1,17 +1,17 @@
 {
   "movie": {
-    "id": 10950,
-    "title": "I Am Sam",
-    "release_date": "2001-12-28",
-    "vote_average": 7.563,
-    "vote_count": 2651,
-    "overview": "Sam, a neurodivergent man, has a daughter with a homeless woman who abandons them when they leave the hospital, leaving Sam to raise Lucy on his own. But as Lucy grows up, Sam's limitations as a parent start to become a problem and the authorities take her away. Sam convinces high-priced lawyer Rita to take his case pro bono and in turn teaches her the value of love and family.",
-    "score": 92.47681945546618
+    "id": 63,
+    "title": "Twelve Monkeys",
+    "release_date": "1995-12-29",
+    "vote_average": 7.617,
+    "vote_count": 9704,
+    "overview": "In the year 2035, convict James Cole reluctantly volunteers to be sent back in time to discover the origin of a deadly virus that wiped out nearly all of the earth's population and forced the survivors into underground communities. But when Cole is mistakenly sent to 1990 instead of 1996, he's arrested and locked up in a mental hospital. There he meets psychiatrist Dr. Kathryn Railly and the son of a famous virus expert who may hold the key to the Army of the 12 Monkeys; thought to be responsible for unleashing the killer disease.",
+    "score": 84.14390157571704
   },
   "facts": [
-    "The movie's main character, Sam, is a neurodivergent man who gets left holding the bag when a homeless woman abandons him and their newborn daughter right outside the hospital.",
-    "Sam manages to recruit a high-priced lawyer named Rita to take his custody case pro bono after the authorities step in and take his daughter away.",
-    "While fighting to get his daughter back, Sam ends up teaching his high-priced attorney Rita a thing or two about the true value of love and family."
+    "Did you know the movie is actually based on a 1962 short film called La Jetée?",
+    "The time-traveling convict James Cole is mistakenly sent to 1990 instead of 1996, which lands him locked up in a mental hospital.",
+    "The film is quite the global project, serving as an international co-production between the United Kingdom, France, Japan, the United States, and Germany."
   ],
-  "preparedAt": "2026-12-28T22:53:20.347Z"
+  "preparedAt": "2026-12-29T20:20:14.711Z"
 }
